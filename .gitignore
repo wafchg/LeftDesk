@@ -1,0 +1,8 @@
+LeftDesk.exe
+*.tmp
+*.user
+*.suo
+*.log
+bin/
+obj/
+.vs/
